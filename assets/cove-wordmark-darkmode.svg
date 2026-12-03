@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 128" fill="none">
+  <g transform="translate(8, 12) scale(0.8125)">
+    <path d="M 106.60 53 A 44 44 0 1 0 106.60 75 H 83.05 A 22 22 0 1 1 83.05 53 Z" fill="#FAFAFA" />
+    <circle cx="64" cy="64" r="9.5" fill="#F97316" />
+  </g>
+  <text x="128" y="83" fill="#FAFAFA" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="62" font-weight="600" letter-spacing="-2.4">cove</text>
+</svg>

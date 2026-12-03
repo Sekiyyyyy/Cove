@@ -1,0 +1,42 @@
+﻿COVE SOFTWARE LICENSE AGREEMENT (PROPRIETARY — ALL RIGHTS RESERVED)
+
+Copyright (c) 2026 Ky (Sekiyyyyy) / Cove. All rights reserved.
+
+1. OWNERSHIP
+   Cove ("the Software"), including its compiled executables, source code,
+   user interface design, animations, and brand assets (the "Cove" name,
+   Harbor Ring mark, and Logo Kit), is the proprietary intellectual property
+   of Ky (Sekiyyyyy) / Cove. The Software is licensed, not sold.
+
+2. GRANT OF LICENSE
+   Subject to the terms of this Agreement, you are granted a limited,
+   non-exclusive, non-transferable, revocable license to download, install,
+   and use official binary releases of the Software on Windows devices for
+   personal or internal non-commercial use, free of charge.
+
+3. RESTRICTIONS
+   Unless expressly permitted in writing by the copyright holder, you may NOT:
+   (a) copy, redistribute, re-host, sublicense, sell, rent, lease, or bundle
+       the Software or its official binaries;
+   (b) reverse engineer, decompile, disassemble, or attempt to derive the
+       source code of the Software, except to the extent expressly permitted
+       by applicable law;
+   (c) remove, obscure, or alter any copyright, trademark, license, or
+       third-party attribution notices included with the Software; or
+   (d) use the "Cove" name, Harbor Ring mark, or Logo Kit to endorse or brand
+       derivative or competing products.
+
+4. THIRD-PARTY OPEN-SOURCE COMPONENTS
+   Certain open-source libraries and components incorporated into the Software
+   remain subject to their respective open-source licenses. Full attributions
+   and license texts are provided in THIRD-PARTY-NOTICES.txt distributed
+   alongside the Software.
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+   ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Contact: https://github.com/Sekiyyyyy/Cove

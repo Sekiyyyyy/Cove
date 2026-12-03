@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a new capability, integration, or visual refinement for Cove.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Description
+      description: Describe what you would like Cove to do while keeping it fast and lightweight.
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Why is this useful?
+      description: Share your daily workflow or inspiration.
+    validations:
+      required: false
