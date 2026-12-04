@@ -76,15 +76,19 @@ Most Dynamic Island apps for Windows run inside Electron or embedded browser eng
 
 > **Note:** Cove is a **closed-source (proprietary)** desktop application distributed exclusively via official binary releases in this repository.
 
-1. Download the latest `Cove-vX.Y.Z-win-x64.zip` from [**GitHub Releases**](https://github.com/Sekiyyyyy/Cove/releases/latest).
-2. Extract the archive to any folder (e.g. `C:\Apps\Cove\`).
-3. Ensure the [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) is installed.
-4. Run **`Cove.exe`** (or `Run-Cove.bat`).
+### Option A — Standalone `.exe` (Recommended, Zero Setup)
+1. Download **`Cove-v1.1.0-win-x64.exe`** directly from [**GitHub Releases**](https://github.com/Sekiyyyyy/Cove/releases/latest).
+2. Double-click **`Cove-v1.1.0-win-x64.exe`** — no ZIP extraction or separate `.NET` runtime installation required.
+
+### Option B — Lightweight Portable `.zip` (~9.3 MB)
+1. Download `Cove-v1.1.0-win-x64.zip` from [**GitHub Releases**](https://github.com/Sekiyyyyy/Cove/releases/latest).
+2. Extract to any folder (e.g. `C:\Apps\Cove\`).
+3. Ensure the [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) is installed, then run **`Cove.exe`**.
 
 ### System Requirements
 - **OS:** Windows 10 (19041+) or Windows 11 (64-bit)
-- **Runtime:** [.NET 10 Desktop Runtime (win-x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
-- **Footprint:** ~15–20 MB idle RAM in Solid mode · ~40 MB in Live Liquid Glass mode · ~0% idle CPU
+- **Runtime:** Included in the standalone `.exe` (or [.NET 10 Desktop Runtime (win-x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) for the `.zip` archive)
+- **Footprint:** ~15–30 MB idle RAM in Solid mode · ~40–60 MB in Live Liquid Glass mode · ~0% idle CPU
 
 ---
 
