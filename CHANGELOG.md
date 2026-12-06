@@ -2,6 +2,17 @@
 
 All notable releases of **Cove** are documented here.
 
+## [2.0.0] — 2026-12-06
+
+### Migrated to Pure Native Rust (`Win32 + Direct2D + DirectWrite`)
+- **Full Native Rust Rewrite:** Rebuilt Cove from C# / .NET 10 WPF to pure native Rust over Win32, Direct2D (`UpdateLayeredWindowIndirect` dirty-rect compositing), DirectWrite, WIC, WASAPI, WinRT SMTC, and `DwmFlush()` VSync pacing.
+  - Standalone binary reduced from **78.9 MB** to **`0.70 MB`**, with **zero `.NET` runtime** required.
+  - Memory footprint reduced to **~15–16 MB Private RAM** and near-zero idle CPU.
+- **Ultra-Lightweight Live Liquid Glass:** Replaced Windows Magnification API (`AMDXN64`/D3D11 overhead) with `GdiStripSampler` perimeter capture + harmonic frosted synthesis + Direct2D `ID2D1BitmapBrush` geometry fill (`~85%` lower RAM with Liquid Glass enabled).
+- **Embedded Compressed Cove Logo:** Added compressed icon/tray assets and crisp vector Direct2D **Cove C-Harbor** signature badge in the UI and Preferences sidebar.
+- **Location-Synced Prayer Times Reminder:** Auto-detects city/country and caches daily schedules (`prayer_cache.json`, Kemenag RI method 20 for Indonesia, MWL otherwise), shows live next-prayer countdown in **Tools**, and fires notch toasts 10 minutes before and at prayer time.
+- **Live App Notifications HUD:** Watches local Windows notification database (`wpndatabase.db` read-only via built-in `winsqlite3.dll`) to surface incoming WhatsApp, Telegram, Discord, and system/app notifications inside the notch.
+
 ## [1.1.0] — 2026-12-04
 
 ### Preferences, Kinetic UX & Polish
