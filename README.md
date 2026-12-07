@@ -26,6 +26,8 @@
   </p>
 
   <p>
+    <a href="https://cove-notch.vercel.app"><strong>Visit Website &amp; Interactive Demo</strong></a>
+    &nbsp;&middot;&nbsp;
     <a href="https://github.com/Sekiyyyyy/Cove/releases/latest"><strong>Download Latest Release (v2.0.0)</strong></a>
     &nbsp;&middot;&nbsp;
     <a href="./CHANGELOG.md">Changelog</a>
