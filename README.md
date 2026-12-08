@@ -28,7 +28,7 @@
   <p>
     <a href="https://cove-notch.vercel.app"><strong>Visit Website &amp; Interactive Demo</strong></a>
     &nbsp;&middot;&nbsp;
-    <a href="https://github.com/Sekiyyyyy/Cove/releases/latest"><strong>Download Latest Release (v2.0.0)</strong></a>
+    <a href="https://github.com/Sekiyyyyy/Cove/releases/latest"><strong>Download Latest Release (v2.1.0)</strong></a>
     &nbsp;&middot;&nbsp;
     <a href="./CHANGELOG.md">Changelog</a>
     &nbsp;&middot;&nbsp;
@@ -79,18 +79,18 @@ Most Dynamic Island apps for Windows run inside Electron, WebView2, or heavy man
 
 > **Note:** Cove is a **closed-source (proprietary)** desktop application distributed exclusively via official binary releases in this repository.
 
-### Option A — Standalone `.exe` (Recommended, Only 0.70 MB · Zero Setup)
-1. Download **`Cove-v2.0.0-win-x64.exe`** directly from [**GitHub Releases**](https://github.com/Sekiyyyyy/Cove/releases/latest).
-2. Double-click **`Cove-v2.0.0-win-x64.exe`** — zero dependencies, no `.NET` runtime, and no ZIP extraction required.
+### Option A — Standalone `.exe` (Recommended, Only 0.73 MB · Zero Setup)
+1. Download **`Cove-v2.1.0-win-x64.exe`** directly from [**GitHub Releases**](https://github.com/Sekiyyyyy/Cove/releases/latest).
+2. Double-click **`Cove-v2.1.0-win-x64.exe`** — zero dependencies, no `.NET` runtime, and no ZIP extraction required.
 
 ### Option B — Portable `.zip`
-1. Download `Cove-v2.0.0-win-x64.zip` from [**GitHub Releases**](https://github.com/Sekiyyyyy/Cove/releases/latest).
+1. Download `Cove-v2.1.0-win-x64.zip` from [**GitHub Releases**](https://github.com/Sekiyyyyy/Cove/releases/latest).
 2. Extract to any folder (e.g. `C:\Apps\Cove\`) and run **`Cove.exe`** (or **`Run-Cove.bat`**).
 
 ### System Requirements
 - **OS:** Windows 10 (19041+) or Windows 11 (64-bit)
 - **Runtime:** None required (pure native Windows binary)
-- **Footprint:** ~15–16 MB Private RAM (both Solid Obsidian & Live Liquid Glass) · ~0% idle CPU
+- **Footprint:** ~14–16 MB Private RAM (both Solid Obsidian & Live Liquid Glass) · ~0% idle CPU
 
 ---
 

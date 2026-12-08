@@ -2,6 +2,22 @@
 
 All notable releases of **Cove** are documented here.
 
+## [2.1.0] — 2026-12-08
+
+### Auto-Startup, Apple-Style UI/UX & Full Lyric + Bug Audit
+- **Windows Auto-Startup (`HKCU\...\Run`):** Added native per-user Windows Startup registration (no administrator rights needed) directly in **Preferences → General** and the **System Tray** right-click menu.
+- **Zero-Truncation Dynamic & Wrapped Lyrics:**
+  - **Compact (Minimized) Pill:** Measures exact rendered DirectWrite width (`IDWriteTextLayout`) and smoothly springs the compact pill width up to `724 px` to fit long lyric lines without cutting them to `...`.
+  - **Expanded Lyrics Stage:** Full downward multi-line word wrapping without ellipsis truncation, dynamic per-line height stacking (zero overlaps), live `Active Lyric Font Size` slider support, and working `Carousel / Spring / Fade` transitions.
+- **Apple macOS-Inspired Preferences & Notch Polish:**
+  - Redesigned native Direct2D Preferences window (`740 × 528` DPI-scaled & centered) with Apple colorful sidebar icon tiles, inset grouped cards with row hairlines, macOS pill toggles, recessed segmented controls, hover states, and full **EN / ID** localization.
+  - Upgraded notch tab bar with a recessed Apple segmented rail, hover thumb scaling on Seek & Volume sliders, wrapped multi-line Quick Note with `Enter` newline support, and 1-click 5-time Prayer Schedule toast preview.
+- **Bug Audit Fixes:**
+  - Fixed **Screen Eyedropper (`Color Pick`)** into a live interactive click-anywhere picker with real-time `#RRGGBB` toast preview (`Esc` to cancel) instead of sampling the notch button itself.
+  - Wired **Clean Desktop** to genuinely hide/restore Windows desktop icons (`SHELLDLL_DefView`) and safely restore on exit.
+  - Wired live **Microphone & Camera Privacy Dots** via Windows `CapabilityAccessManager` registry checks.
+  - Fixed `WM_PREFS_CHANGED` so Liquid Glass, tab disabling, prayer sync, and `Clear Cached Lyrics` (disk + memory) apply immediately.
+
 ## [2.0.0] — 2026-12-06
 
 ### Migrated to Pure Native Rust (`Win32 + Direct2D + DirectWrite`)
