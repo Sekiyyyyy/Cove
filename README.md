@@ -79,13 +79,12 @@ Most Dynamic Island apps for Windows run inside Electron, WebView2, or heavy man
 
 > **Note:** Cove is a **closed-source (proprietary)** desktop application distributed exclusively via official binary releases in this repository.
 
-### Option A — Standalone `.exe` (Recommended, Only 0.73 MB · Zero Setup)
-1. Download **`Cove-v2.1.0-win-x64.exe`** directly from [**GitHub Releases**](https://github.com/Sekiyyyyy/Cove/releases/latest).
-2. Double-click **`Cove-v2.1.0-win-x64.exe`** — zero dependencies, no `.NET` runtime, and no ZIP extraction required.
+### Option A — Windows Installer (Recommended, Only 0.66 MB)
+1. Download **`Cove-Setup-v2.1.0-win-x64.exe`** from [**GitHub Releases**](https://github.com/Sekiyyyyy/Cove/releases/latest).
+2. Run the dark Apple-style installer to choose your install folder (defaults to `%LocalAppData%\Programs\Cove`, no Admin prompt required), create Start Menu / Desktop shortcuts, enable Windows Auto-Startup, and register clean uninstallation in **Windows Settings → Installed Apps**.
 
-### Option B — Portable `.zip`
-1. Download `Cove-v2.1.0-win-x64.zip` from [**GitHub Releases**](https://github.com/Sekiyyyyy/Cove/releases/latest).
-2. Extract to any folder (e.g. `C:\Apps\Cove\`) and run **`Cove.exe`** (or **`Run-Cove.bat`**).
+### Option B — Portable Standalone `.exe` / `.zip`
+- Download **`Cove-v2.1.0-win-x64.exe`** (`0.73 MB`, double-click to run directly) or **`Cove-v2.1.0-win-x64.zip`** (`0.37 MB`, extract anywhere and run `Cove.exe`).
 
 ### System Requirements
 - **OS:** Windows 10 (19041+) or Windows 11 (64-bit)
