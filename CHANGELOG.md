@@ -2,6 +2,27 @@
 
 All notable releases of **Cove** are documented here.
 
+## [2.2.0] — 2026-12-23
+
+### Redesigned UI, Plus Jakarta Sans & Bug Fixes
+- **New look for every page:** One set of buttons, segmented controls, switches, and spacing across all notch tabs and Preferences. Text is larger and set in the embedded **Plus Jakarta Sans** again, and sliders, dividers, and upcoming lyric lines are now clearly visible.
+- **Tidier Preferences:** Every row shares the same height and alignment, with shorter labels in **EN / ID** and the leftover untranslated or cut-off text fixed.
+- **Floating Pill** sits closer to the top edge by default (`6 px`).
+- **Spotlight** now finds installed Start Menu apps.
+- **File Shelf & Clipboard:** Lists scroll, and shelf files can be dragged back out. Clipboard entries marked private by password managers are skipped.
+- **Lyrics:** Titles such as `Song (Official Video)` or `Song - Remastered` now find their lyrics, the closest-duration match is used, and a failed lookup is retried instead of being remembered.
+
+### Fixed
+- Quick Notes were lost when the panel closed while typing.
+- The panel could stay stuck open, and `Esc` or clicking outside did not always close it.
+- **Switch Source** did nothing; the playback position and lyrics could lag behind the player.
+- Toasts no longer close an open panel; they appear in its header.
+- The notch now follows display scale and resolution changes, and the tray icon returns after Explorer restarts.
+- Fixed a memory leak that grew while music was playing, and reduced redraw work while music plays or the pointer moves over the panel.
+
+### Footprint
+- `Cove.exe` is now `1.00 MB` (was `0.73 MB`), mostly from the embedded font.
+
 ## [2.1.0] — 2026-12-08
 
 ### Auto-Startup, Apple-Style UI/UX & Full Lyric + Bug Audit
